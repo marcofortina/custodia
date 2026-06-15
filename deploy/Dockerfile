@@ -18,7 +18,7 @@ RUN go build -tags="${GO_BUILD_TAGS}" -trimpath -ldflags="-s -w -X custodia/inte
  && go build -tags="${GO_BUILD_TAGS}" -trimpath -ldflags="-s -w -X custodia/internal/build.Version=${CUSTODIA_VERSION} -X custodia/internal/build.Commit=${CUSTODIA_COMMIT} -X custodia/internal/build.Date=${CUSTODIA_DATE}" -o /out/custodia-admin ./cmd/custodia-admin \
  && go build -tags="${GO_BUILD_TAGS}" -trimpath -ldflags="-s -w -X custodia/internal/build.Version=${CUSTODIA_VERSION} -X custodia/internal/build.Commit=${CUSTODIA_COMMIT} -X custodia/internal/build.Date=${CUSTODIA_DATE}" -o /out/custodia-signer ./cmd/custodia-signer
 
-FROM alpine:3.23
+FROM alpine:3.24
 RUN addgroup -S -g 65532 custodia \
  && adduser -S -D -H -u 65532 -G custodia custodia
 WORKDIR /app
