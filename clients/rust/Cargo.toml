@@ -24,7 +24,7 @@ name = "custodia_client"
 path = "src/lib.rs"
 
 [dependencies]
-aes-gcm = "0.10"
+aes-gcm = "0.11"
 base64 = "0.22"
 hmac = "0.13"
 rand = "0.10"
