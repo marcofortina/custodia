@@ -29,7 +29,7 @@ base64 = "0.22"
 hmac = "0.13"
 rand = "0.10"
 sha2 = "0.11"
-x25519-dalek = { version = "2", features = ["static_secrets"] }
+x25519-dalek = { version = "3", features = ["static_secrets"] }
 reqwest = { version = "0.12.28", default-features = false, features = ["blocking", "json", "rustls-tls"] }
 # reqwest 0.12 pulls the newer rustls-webpki/idna security baseline. Keep url
 # explicit so lockfile regeneration cannot drift back to the vulnerable idna 0.5 line.
